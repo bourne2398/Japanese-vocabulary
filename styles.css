@@ -122,3 +122,43 @@
   #review-screen .keyboard-hint{font-size:9px;line-height:1.2;margin:4px 0 0}
   #review-screen footer,footer{padding:3px 0;margin-top:0}
 }
+
+
+/* Active recall layout refinement */
+#review-screen .review-heading h1{
+  font-size:clamp(21px,2.6vw,27px);
+  line-height:1.15;
+  letter-spacing:-.7px;
+  margin:5px 0 7px;
+}
+#review-screen .review-heading .eyebrow{font-size:9px}
+#review-screen .progress-track{margin:15px 0 20px}
+#review-screen .stats-row,
+#review-screen .answer-actions{display:none!important}
+#review-screen .flashcard-wrap{
+  width:100%;
+  max-width:100%;
+  margin:18px auto 12px;
+}
+#review-screen .flashcard{
+  width:100%;
+  min-height:390px;
+  padding:26px 32px;
+  border-radius:26px;
+}
+#review-screen .card-center{min-height:245px}
+#review-screen .japanese-word{font-size:clamp(42px,7vw,68px)}
+#review-screen .english-meaning{font-size:clamp(26px,4vw,36px)}
+#review-screen .keyboard-hint{
+  margin-top:12px;
+  font-size:10px;
+}
+@media(max-width:760px){
+  #review-screen .review-heading h1{font-size:22px}
+  #review-screen .flashcard{min-height:330px;padding:20px 18px}
+  #review-screen .card-center{min-height:205px}
+}
+@media(max-width:390px){
+  #review-screen .flashcard{min-height:290px}
+  #review-screen .card-center{min-height:170px}
+}
