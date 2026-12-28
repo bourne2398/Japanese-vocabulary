@@ -172,3 +172,40 @@
 #review-screen .card-center{min-height:270px}
 #review-screen .japanese-word{font-size:clamp(44px,6vw,70px)}
 @media(max-width:760px){#review-screen .flashcard{min-height:340px;padding:20px}#review-screen .card-center{min-height:220px}}
+
+
+/* Place review statistics beside the flashcard on the right */
+#review-screen .stats-row{
+  display:flex!important;
+  flex-direction:column;
+  gap:12px;
+  width:190px;
+  flex:0 0 190px;
+  margin:0;
+}
+#review-screen .stat-card{
+  min-height:76px;
+  padding:14px 16px;
+}
+#review-screen .flashcard-wrap{
+  flex:1 1 auto;
+  min-width:0;
+  width:auto;
+  max-width:none;
+  margin:0;
+}
+#review-screen .review-content-layout{
+  display:flex;
+  align-items:stretch;
+  gap:20px;
+}
+#review-screen .review-content-layout .flashcard-wrap{order:1}
+#review-screen .review-content-layout .stats-row{order:2;justify-content:center}
+@media(max-width:760px){
+  #review-screen .review-content-layout{flex-direction:column;gap:12px}
+  #review-screen .review-content-layout .stats-row{
+    width:100%;flex:0 0 auto;flex-direction:row;
+  }
+  #review-screen .review-content-layout .stat-card{flex:1;min-width:0}
+  #review-screen .review-content-layout .flashcard-wrap{width:100%}
+}
