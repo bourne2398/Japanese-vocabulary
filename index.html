@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="./styles.css?v=20261228-active-recall-v2">
   <script defer src="./lesson-data-1-78.js?v=20261228-active-recall-v2"></script>
   <script defer src="./app.js?v=20261228-active-recall-v2"></script>
-  <script>if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));</script>
+  <script>if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" }).then(registration => registration.update()).catch(() => {}));</script>
 </head>
 <body>
   <div class="app-shell">
