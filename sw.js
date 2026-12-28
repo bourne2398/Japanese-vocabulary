@@ -32,7 +32,7 @@ self.addEventListener('fetch', event => {
   // Prefer fresh deployed assets; fall back to this build's offline cache.
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request).then(response => {
+      fetch(request, { cache: 'no-store' }).then(response => {
         if (response.ok) caches.open(CACHE_NAME).then(cache => cache.put('./index.html', response.clone()));
         return response;
       }).catch(() => caches.open(CACHE_NAME).then(cache => cache.match('./index.html')))
