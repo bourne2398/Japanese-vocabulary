@@ -162,3 +162,13 @@
   #review-screen .flashcard{min-height:290px}
   #review-screen .card-center{min-height:170px}
 }
+
+/* Active recall layout: remove marked rows and expand the card */
+@media screen and (min-width:761px){.app-shell{max-width:1320px}}
+#review-screen .review-heading h1{font-size:clamp(21px,2.4vw,26px);letter-spacing:-.65px;margin:5px 0 7px}
+#review-screen .stats-row,#review-screen .answer-actions{display:none!important}
+#review-screen .flashcard-wrap{width:100%;max-width:none;margin:20px auto 12px}
+#review-screen .flashcard{width:100%;min-height:420px;padding:28px 34px}
+#review-screen .card-center{min-height:270px}
+#review-screen .japanese-word{font-size:clamp(44px,6vw,70px)}
+@media(max-width:760px){#review-screen .flashcard{min-height:340px;padding:20px}#review-screen .card-center{min-height:220px}}
